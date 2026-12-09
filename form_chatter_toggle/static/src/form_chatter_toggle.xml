@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <!-- The button sits next to the view switchers, in the control panel
+         itself: every view renders `web.ControlPanel`, so a form with a
+         template of its own gets the button too. It only shows where the
+         form controller announced a chatter through the env. -->
+    <t t-name="form_chatter_toggle.ControlPanel" t-inherit="web.ControlPanel"
+        t-inherit-mode="extension">
+        <xpath expr="//t[@t-slot='control-panel-navigation-additional']"
+            position="before">
+            <!-- `viewType` belongs to the config of the nearest view
+                 (web/views/view.js:366), so an embedded list or kanban that
+                 renders a control panel of its own inside a form does not
+                 repeat the button. -->
+            <button t-if="env.chatterToggle and env.chatterToggle.state.available and env.config?.viewType === 'form'"
+                type="button" data-tooltip="Chatter"
+                class="btn btn-secondary o_switch_view o_form_chatter_toggle d-none d-md-inline d-print-none"
+                t-att-class="{ active: !env.chatterToggle.state.folded }"
+                t-on-click="() => env.chatterToggle.toggle()">
+                <i t-attf-class="fa fa-fw {{ env.chatterToggle.state.folded ? 'fa-comments-o' : 'fa-close' }} mt-1"/>
+            </button>
+        </xpath>
+    </t>
+
+</templates>

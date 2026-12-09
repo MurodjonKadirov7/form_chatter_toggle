@@ -1,0 +1,18 @@
+// Scoped to the action manager, so a form opened in a dialog keeps its chatter.
+// Only from md up: below it the button itself is d-none, and a chatter folded
+// on a desktop must not stay hidden on a phone, out of reach.
+@include media-breakpoint-up(md) {
+    body.o_chatter_folded .o_action_manager {
+        .o-mail-Form-chatter {
+            display: none;
+        }
+
+        // mail/static/src/chatter/web/form_renderer.scss:31 shrinks the right
+        // padding of the sheet while an aside chatter follows it. The hidden
+        // chatter still matches that :has(), so the padding is put back here
+        // and both sides of the sheet stay even.
+        .o_form_sheet_bg:has(+ .o-mail-Form-chatter.o-aside) {
+            --formView-sheetBg-padding-right: var(--formView-sheetBg-padding-x);
+        }
+    }
+}
