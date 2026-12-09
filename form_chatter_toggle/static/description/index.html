@@ -3,11 +3,11 @@
     <h1 style="font-size:40px;font-weight:800;color:#714B67;margin:0 0 10px;">Hide Chatter</h1>
     <p style="font-size:19px;color:#4b5563;max-width:860px;margin:0 auto 18px;line-height:1.6;">
       The messages panel of a form takes a good part of a wide screen, and a long order is read more comfortably
-      without it. In Odoo 19 one button next to the pager folds the chatter away on any form and brings it back.
+      without it. In Odoo 18 one button next to the pager folds the chatter away on any form and brings it back.
       Your browser remembers the choice.
     </p>
     <div>
-      <span style="display:inline-block;background-color:#714B67;color:#ffffff;padding:5px 12px;margin:4px;border-radius:20px;font-size:13px;">Odoo 19</span><span style="display:inline-block;background-color:#714B67;color:#ffffff;padding:5px 12px;margin:4px;border-radius:20px;font-size:13px;">Free</span><span style="display:inline-block;background-color:#f3eef2;color:#714B67;padding:5px 12px;margin:4px;border-radius:20px;font-size:13px;">depends: web, mail</span><span style="display:inline-block;background-color:#f3eef2;color:#714B67;padding:5px 12px;margin:4px;border-radius:20px;font-size:13px;">Hide chatter</span><span style="display:inline-block;background-color:#f3eef2;color:#714B67;padding:5px 12px;margin:4px;border-radius:20px;font-size:13px;">Collapse chatter</span><span style="display:inline-block;background-color:#f3eef2;color:#714B67;padding:5px 12px;margin:4px;border-radius:20px;font-size:13px;">Toggle chatter</span><span style="display:inline-block;background-color:#f3eef2;color:#714B67;padding:5px 12px;margin:4px;border-radius:20px;font-size:13px;">Full width form</span><span style="display:inline-block;background-color:#f3eef2;color:#714B67;padding:5px 12px;margin:4px;border-radius:20px;font-size:13px;">EN &middot; RU &middot; UZ</span>
+      <span style="display:inline-block;background-color:#714B67;color:#ffffff;padding:5px 12px;margin:4px;border-radius:20px;font-size:13px;">Odoo 18</span><span style="display:inline-block;background-color:#714B67;color:#ffffff;padding:5px 12px;margin:4px;border-radius:20px;font-size:13px;">Free</span><span style="display:inline-block;background-color:#f3eef2;color:#714B67;padding:5px 12px;margin:4px;border-radius:20px;font-size:13px;">depends: web, mail</span><span style="display:inline-block;background-color:#f3eef2;color:#714B67;padding:5px 12px;margin:4px;border-radius:20px;font-size:13px;">Hide chatter</span><span style="display:inline-block;background-color:#f3eef2;color:#714B67;padding:5px 12px;margin:4px;border-radius:20px;font-size:13px;">Collapse chatter</span><span style="display:inline-block;background-color:#f3eef2;color:#714B67;padding:5px 12px;margin:4px;border-radius:20px;font-size:13px;">Toggle chatter</span><span style="display:inline-block;background-color:#f3eef2;color:#714B67;padding:5px 12px;margin:4px;border-radius:20px;font-size:13px;">Full width form</span><span style="display:inline-block;background-color:#f3eef2;color:#714B67;padding:5px 12px;margin:4px;border-radius:20px;font-size:13px;">EN &middot; RU &middot; UZ</span>
     </div>
   </div>
 
@@ -119,13 +119,13 @@
   <div style="overflow-x:auto;margin-bottom:32px;">
     <table class="table" style="margin:0;">
       <tbody>
-      <tr style="background-color:#f7f5fa;"><td style="padding:12px 16px;width:28%;"><b>Odoo version</b></td><td style="padding:12px 16px;">19.0, Community and Enterprise</td></tr>
+      <tr style="background-color:#f7f5fa;"><td style="padding:12px 16px;width:28%;"><b>Odoo version</b></td><td style="padding:12px 16px;">18.0, Community and Enterprise</td></tr>
       <tr><td style="padding:12px 16px;width:28%;"><b>Depends on</b></td><td style="padding:12px 16px;"><code>web</code> and <code>mail</code></td></tr>
       <tr style="background-color:#f7f5fa;"><td style="padding:12px 16px;width:28%;"><b>Price</b></td><td style="padding:12px 16px;">Free</td></tr>
       <tr><td style="padding:12px 16px;width:28%;"><b>How it works</b></td><td style="padding:12px 16px;">Front-end only: a patch of the form controller and one button added to the standard control panel. No new model, no field, no setting, nothing stored in the database</td></tr>
       <tr style="background-color:#f7f5fa;"><td style="padding:12px 16px;width:28%;"><b>Where</b></td><td style="padding:12px 16px;">Every form view whose arch has a <code>&lt;chatter/&gt;</code>, in any app. Not in dialogs, not below the tablet width</td></tr>
       <tr><td style="padding:12px 16px;width:28%;"><b>Remembered</b></td><td style="padding:12px 16px;">Per browser (local storage), for all forms at once</td></tr>
-      <tr style="background-color:#f7f5fa;"><td style="padding:12px 16px;width:28%;"><b>Languages</b></td><td style="padding:12px 16px;">English (source), Russian, Uzbek (the button tooltip)</td></tr>
+      <tr style="background-color:#f7f5fa;"><td style="padding:12px 16px;width:28%;"><b>Languages</b></td><td style="padding:12px 16px;">English (source), Russian, Uzbek (the button tooltip). Odoo 18 ships without Uzbek: add the language first (Settings &rarr; Translations &rarr; Languages, developer mode)</td></tr>
       <tr><td style="padding:12px 16px;width:28%;"><b>Tests</b></td><td style="padding:12px 16px;">4 automated tests: the files are in the backend bundle, the control panel anchor and every imported function exist in this Odoo version, forms still declare their chatter with a <code>&lt;chatter/&gt;</code> node. Folding, reload and list view checked in a real browser</td></tr>
       <tr style="background-color:#f7f5fa;"><td style="padding:12px 16px;width:28%;"><b>License</b></td><td style="padding:12px 16px;">LGPL-3</td></tr>
       </tbody>

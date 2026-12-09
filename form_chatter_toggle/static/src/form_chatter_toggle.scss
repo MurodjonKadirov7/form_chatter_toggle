@@ -7,7 +7,7 @@
             display: none;
         }
 
-        // mail/static/src/chatter/web/form_renderer.scss:31 shrinks the right
+        // mail/static/src/chatter/web/form_renderer.scss:30 shrinks the right
         // padding of the sheet while an aside chatter follows it. The hidden
         // chatter still matches that :has(), so the padding is put back here
         // and both sides of the sheet stay even.

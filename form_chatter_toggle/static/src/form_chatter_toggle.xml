@@ -10,7 +10,7 @@
         <xpath expr="//t[@t-slot='control-panel-navigation-additional']"
             position="before">
             <!-- `viewType` belongs to the config of the nearest view
-                 (web/views/view.js:366), so an embedded list or kanban that
+                 (web/views/view.js:367), so an embedded list or kanban that
                  renders a control panel of its own inside a form does not
                  repeat the button. -->
             <button t-if="env.chatterToggle and env.chatterToggle.state.available and env.config?.viewType === 'form'"
