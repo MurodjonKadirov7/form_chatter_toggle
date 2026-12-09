@@ -1,6 +1,6 @@
 # Hide Chatter
 
-A free Odoo 19 module: one button next to the pager folds the chatter away
+A free Odoo 20 module: one button next to the pager folds the chatter away
 on any form and brings it back.
 
 ![Hide Chatter](form_chatter_toggle/static/description/banner.png)
@@ -15,7 +15,7 @@ for all forms, so the panel stays folded until it is asked back.
 - From the tablet width up; on a phone the chatter stays visible.
 - Front-end only: no new model, field or setting.
 
-- Odoo 19 Community and Enterprise; depends on `web` and `mail`.
+- Odoo 20 Community and Enterprise; depends on `web` and `mail`.
 - Translations: English, Russian, Uzbek.
 
 ## Installation

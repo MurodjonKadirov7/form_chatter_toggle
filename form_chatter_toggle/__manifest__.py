@@ -1,7 +1,7 @@
 # Copyright todoo.uz. License LGPL-3.
 {
     'name': 'Hide Chatter | Collapse Chatter Toggle Button on Forms',
-    'version': '19.0.1.1.0',
+    'version': '20.0.1.1.0',
     'category': 'Extra Tools',
     'summary': 'Hide chatter: one button next to the view switcher folds the chatter away on any form and '
                'brings it back; a wider form view for long orders and invoices; collapse chatter, toggle chatter, '

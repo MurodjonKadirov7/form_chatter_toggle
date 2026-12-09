@@ -5,20 +5,23 @@
          itself: every view renders `web.ControlPanel`, so a form with a
          template of its own gets the button too. It only shows where the
          form controller announced a chatter through the env. -->
+    <!-- 20: slot `t-call-slot` bilan chaqiriladi (web control_panel.xml:111); shablonda
+         nomlar faqat `this.` orqali; ikonka Material (account_accountant
+         bank_reconciliation/kanban_controller.xml:15 dagi xuddi shu tugma). -->
     <t t-name="form_chatter_toggle.ControlPanel" t-inherit="web.ControlPanel"
         t-inherit-mode="extension">
-        <xpath expr="//t[@t-slot='control-panel-navigation-additional']"
+        <xpath expr="//t[@t-call-slot='control-panel-navigation-additional']"
             position="before">
             <!-- `viewType` belongs to the config of the nearest view
-                 (web/views/view.js:366), so an embedded list or kanban that
+                 (web/views/view.js:382), so an embedded list or kanban that
                  renders a control panel of its own inside a form does not
                  repeat the button. -->
-            <button t-if="env.chatterToggle and env.chatterToggle.state.available and env.config?.viewType === 'form'"
+            <button t-if="this.env.chatterToggle and this.env.chatterToggle.state.available and this.env.config?.viewType === 'form'"
                 type="button" data-tooltip="Chatter"
                 class="btn btn-secondary o_switch_view o_form_chatter_toggle d-none d-md-inline d-print-none"
-                t-att-class="{ active: !env.chatterToggle.state.folded }"
-                t-on-click="() => env.chatterToggle.toggle()">
-                <i t-attf-class="fa fa-fw {{ env.chatterToggle.state.folded ? 'fa-comments-o' : 'fa-close' }} mt-1"/>
+                t-att-class="{ active: !this.env.chatterToggle.state.folded }"
+                t-on-click="() => this.env.chatterToggle.toggle()">
+                <i class="oi oi-fw mt-1" t-attf-data-icon="{{ this.env.chatterToggle.state.folded ? 'forum' : 'close' }}"/>
             </button>
         </xpath>
     </t>
